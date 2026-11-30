@@ -1,10 +1,10 @@
 {
-  "code": 280,
-  "name": "2.6.60",
+  "code": 282,
+  "name": "2.6.62",
   "apk": "https://ranshuang-1508490447.cos.ap-beijing.myqcloud.com/ranshuang-console.bin",
-  "md5": "6ce99fa442ddbcd34adb826ea9f9a979",
+  "md5": "97865f50ded1ad49c45035713a5b8d3b",
   "size": 3199493,
-  "notes": "悬浮球贴边间隙改为 10px，更贴边、更好按",
+  "notes": "更新",
   "force": true,
-  "at": "2026-11-30T13:15:27"
+  "at": "2026-11-30T15:01:22"
 }
