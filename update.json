@@ -1,10 +1,10 @@
 {
-  "code": 273,
-  "name": "2.6.54",
+  "code": 276,
+  "name": "2.6.56",
   "apk": "https://ranshuang-1508490447.cos.ap-beijing.myqcloud.com/ranshuang-console.bin",
-  "md5": "10b369c9968d5a2ca0fa2bfc9597d535",
+  "md5": "5900ff440eb3f164cff905b377c25dd8",
   "size": 3195397,
-  "notes": "更新弹窗去掉改地址入口；检查更新只提示是否有新版本；修复主按钮点击后文字消失；检查更新提速至 0.4 秒",
+  "notes": "底栏状态改为「游戏已连接」，不再显示内部通道名",
   "force": false,
-  "at": "2026-11-30T11:27:28"
+  "at": "2026-11-30T12:03:49"
 }
