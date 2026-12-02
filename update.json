@@ -1,10 +1,10 @@
 {
-  "code": 311,
-  "name": "2.6.91",
+  "code": 312,
+  "name": "2.6.92",
   "apk": "https://ranshuang-1508490447.cos.ap-beijing.myqcloud.com/ranshuang.bin",
-  "md5": "9cef48962823fe19d8f8ae32d55c19c9",
+  "md5": "5d8ee247d75b616dbeae0e80fd1a5223",
   "size": 3220058,
-  "notes": "冰原巨兽一轮可派满 6 队：搜索最高级多搜一次，同目标不同坐标可并行",
+  "notes": "无尽疯狂修复：上一轮跑完再等 10 秒自动开下一轮；冰原巨兽卡显示「出征中 / N 秒」倒计时",
   "force": true,
-  "at": "2026-12-02T13:12:20"
+  "at": "2026-12-02T14:11:27"
 }
